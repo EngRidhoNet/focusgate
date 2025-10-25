@@ -1,0 +1,24 @@
+{
+    "name": "focuspay",
+    "version": "1.0.0",
+    "description": "Chrome Extension for focus blocking with Pomodoro and paid unlocks",
+    "scripts": {
+        "build:ext": "cd extension && vite build",
+        "dev:ext": "cd extension && vite",
+        "preview:ext": "cd extension && vite preview"
+    },
+    "devDependencies": {
+        "@types/chrome": "^0.1.24",
+        "@types/react": "^18.2.43",
+        "@types/react-dom": "^18.2.17",
+        "@vitejs/plugin-react": "^5.1.0",
+        "autoprefixer": "^10.4.16",
+        "postcss": "^8.4.32",
+        "typescript": "^5.2.2",
+        "vite": "^7.1.12"
+    },
+    "dependencies": {
+        "react": "^19.2.0",
+        "react-dom": "^19.2.0"
+    }
+}

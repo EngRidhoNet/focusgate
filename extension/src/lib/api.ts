@@ -1,0 +1,1 @@
+export const BACKEND_BASE = "http://localhost:8787"; // Change for prod

@@ -1,0 +1,45 @@
+{
+    "manifest_version": 3,
+    "name": "FocusPay — Site Blocker + Pomodoro",
+    "version": "0.1.0",
+    "description": "Blokir situs berdasarkan jadwal + Pomodoro. (Step 1 build)",
+    "permissions": [
+        "storage",
+        "declarativeNetRequest",
+        "declarativeNetRequestWithHostAccess",
+        "declarativeNetRequestFeedback",
+        "notifications",
+        "tabs"
+    ],
+    "host_permissions": ["*://*/*"],
+    "background": {
+        "service_worker": "background/index.js",
+        "type": "module"
+    },
+    "action": {
+        "default_title": "FocusPay",
+        "default_popup": "popup/index.html"
+    },
+    "options_page": "options/index.html",
+    "icons": {
+        "16": "icon/16.png",
+        "32": "icon/32.png",
+        "48": "icon/48.png",
+        "128": "icon/128.png"
+    },
+    "declarative_net_request": {
+        "rule_resources": [
+            {
+                "id": "ruleset_1",
+                "enabled": true,
+                "path": "rules/default_rules.json"
+            }
+        ]
+    },
+    "web_accessible_resources": [
+        {
+            "resources": ["blocked/index.html", "assets/*"],
+            "matches": ["*://*/*"]
+        }
+    ]
+}

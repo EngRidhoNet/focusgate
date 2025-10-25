@@ -1,0 +1,1 @@
+{"root":["../../extension/src/background/index.ts","../../extension/src/lib/patterns.ts","../../extension/src/lib/scheduler.ts","../../extension/src/options/main.tsx","../../extension/src/popup/main.tsx","../../extension/src/popup/popup.tsx","../../extension/vite.config.ts","../../extension/manifest.json"],"version":"5.9.3"}
